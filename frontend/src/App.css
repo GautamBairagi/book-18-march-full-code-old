@@ -1,0 +1,602 @@
+.custom-input::placeholder {
+  color: #a1a1aa;
+  opacity: 1;
+  /* Full opacity */
+}
+
+body {
+  font-family: "Poppins", sans-serif !important;
+}
+
+
+
+
+
+/* testimonials */
+.testimonials-section {
+  background-color: var(--primary-black);
+  padding: 5rem 2rem;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+  margin-top: 100px;
+
+
+}
+
+.testimonial-card {
+  background: rgba(17, 17, 17, 0.6);
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  padding: 20px;
+  transition: transform 0.3s ease;
+
+
+
+  height: 300px;
+
+
+  margin: 0 10px;
+
+
+
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-rating {
+  color: var(--primary-yellow);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial-text {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-style: italic;
+
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+
+}
+
+
+
+/* 
+@media screen and (max-width: 768px) {
+  .testimonials-container {
+    padding: 2rem 1rem;
+    margin-top: 50px;
+  }
+
+  .testimonial-card {
+    height: auto;
+    padding: 15px;
+    margin: 0 5px;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .testimonial-author {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .author-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+  }
+
+  .author-info h4,
+  .author-info p {
+    font-size: 0.9rem;
+  }
+}
+ */
+
+
+
+.author-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-info h4 {
+  color: var(--primary-yellow);
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.author-info p {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bookimg {
+  width: 30px;
+  height: 30px;
+  border: 2px solid white;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.help1 {
+  width: 50%;
+  background-color: transparent !important;
+  border: 1px solid #fcd34d;
+}
+
+.bnt-primary {
+  background-color: #fcd34d !important;
+  color: black;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 30px;
+}
+
+.contact-info i {
+  font-size: 24px;
+  margin-right: 10px;
+  color: #fcd34d;
+}
+
+.contact-info a {
+  text-decoration: none;
+  color: #0d6efd;
+  font-weight: bold;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-form {
+  border: 1px solid #fcd34d;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.btn-orange {
+  background-color: #fcd34d;
+  border: none;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-orange:hover {
+  background-color: #fcd34d;
+}
+
+.library-page {
+  padding-top: 70px !important;
+}
+
+/* Section Styling */
+.books-section {
+  border: 1px solid #fcd34d !important;
+  padding: 1rem !important;
+  border-radius: 1rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.books-section h2 {
+  font-size: 1.3rem !important;
+  font-weight: 600 !important;
+  color: #fcd34d !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Horizontal Scroll for Books */
+.horizontal-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.horizontal-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #fcd34d;
+  border-radius: 4px;
+}
+
+.horizontal-scroll-container::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+/* Book Card */
+.book-card-wrapper {
+  flex: 0 0 auto;
+  width: 120px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Book Image */
+.book-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Hover Zoom with Restriction */
+.book-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.book-card img:hover {
+  transform: scale(4);
+  transform-origin: center center;
+  z-index: 10;
+}
+
+/* Book Title Overlay */
+.book-title-overlay {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-size: 12px;
+  text-align: center;
+  padding: 2px 0;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.book-card:hover .book-title-overlay {
+  opacity: 1;
+}
+
+/* Mobile Specific */
+@media (max-width: 768px) {
+  .horizontal-scroll-container {
+    flex-wrap: nowrap;
+  }
+
+  .book-card-wrapper {
+    width: 100px;
+  }
+
+  .book-card img:hover {
+    transform: scale(2.5);
+    /* Mobile pe thoda kam zoom */
+  }
+}
+
+.btn-primary {
+  background-color: #fcd34d;
+  border: 0;
+  color: black;
+}
+
+.btn-primary:hover {
+  background-color: goldenrod;
+  border: 0;
+  color: black;
+}
+
+.salessupoortbutton:hover {
+  color: black !important;
+}
+
+.imgtd {
+  display: flex;
+  justify-content: center;
+}
+
+.promo-container {
+  background-color: #000;
+  color: goldenrod;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 400px;
+  margin: auto;
+}
+
+.promo-nav {
+  display: flex;
+  justify-content: start;
+  margin-bottom: 20px;
+}
+
+.promo-back-link {
+  color: white !important;
+  text-decoration: none;
+}
+
+.promo-input-group {
+  margin-bottom: 20px;
+}
+
+.promo-label {
+  display: block;
+  font-weight: bold;
+  font-size: 27px;
+  margin-bottom: 5px;
+  margin-top: 50px;
+}
+
+.promo-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid goldenrod;
+  background-color: #222;
+  color: white;
+  border-radius: 5px;
+}
+
+.promo-btn {
+  background-color: goldenrod;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.promo-btn:hover {
+  background-color: #b8860b;
+}
+
+.promo-alert {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: rgba(218, 165, 32, 0.2);
+  border: 1px solid goldenrod;
+  border-radius: 5px;
+}
+
+@media (max-width: 767px) {
+  .mobileaudio {
+    display: none !important;
+  }
+
+  .deskaudio {
+    display: block !important;
+  }
+}
+
+.deskaudio {
+  display: none;
+}
+
+.Toastify__toast-container {
+  z-index: 9999 !important;
+}
+
+/* nav{
+  border: 1px solid goldenrod;
+  width: 200px;
+ height: 40px;
+  border-radius: 10px;
+  padding: 10px;
+
+}
+nav a{
+  margin-top: 20px;
+} */
+
+.fa-star {
+  transition: color 0.2s;
+}
+
+/* .slick-track {
+  width: auto !important;
+  display: flex;
+  gap: 1rem;
+  
+
+
+}
+.slick-list{
+  display:contents;
+
+} */
+/* .slick-slide{ */
+
+/* width: 200%; */
+/* } */
+
+
+.testimonial-card {
+  background: rgba(17, 17, 17, 0.6);
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 0 10px;
+  height: 100%;
+  /* ensure uniform height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.testimonials-grid .slick-slide {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+.msgss {
+  background-color: white !important;
+  width: 2000px !important;
+  color: red;
+}
+
+
+.mobiletestbutton {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .desktoptestbutton {
+    display: none !important;
+  }
+
+  .mobiletestbutton {
+    display: block !important;
+  }
+}
+
+
+
+
+
+
+:root {
+  --faq-smartlife-primary: #ffc107; /* Yellow */
+  --faq-smartlife-bg: #000000;     /* Dark background */
+  --faq-smartlife-light: #f5f5f5;
+  --faq-smartlife-dark: #1a1a1a;
+}
+
+/* FAQ Section Styling */
+.faq-smartlife-section {
+  background-color: var(--faq-smartlife-bg);
+  color: var(--faq-smartlife-light);
+  /* padding: 2rem 0; */
+  max-width: 800px;
+}
+
+/* Headings */
+.faq-smartlife-subtitle {
+  color: var(--faq-smartlife-primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.faq-smartlife-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+/* Accordion Customization */
+.faq-smartlife-section .accordion-item {
+  background-color: var(--faq-smartlife-dark);
+  border: none;
+  margin-bottom: 1px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.faq-smartlife-section .accordion-button {
+  background-color: var(--faq-smartlife-dark);
+  color: var(--faq-smartlife-primary);
+  font-weight: 600;
+  padding: 1rem;
+  border: none;
+  position: relative;
+}
+
+.faq-smartlife-section .accordion-button:focus {
+  box-shadow: none;
+}
+
+.faq-smartlife-section .accordion-button::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23ffc107' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.5 5.5l6 6 6-6L12.5 4 8 8.5 3.5 4z'/%3E%3C/svg%3E");
+  transform: rotate(0deg);
+}
+
+.faq-smartlife-section .accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+
+.faq-smartlife-section .accordion-body {
+  background-color: #111;
+  color: #ccc;
+  padding: 1rem 1.5rem;
+}
+
+/* Optional: Animate Accordion */
+.faq-smartlife-section .accordion-collapse {
+  transition: all 0.3s ease;
+}
+.faq-smartlife-section .accordion-body {
+  display: block !important;
+  visibility: visible !important;
+  overflow: visible !important;
+  background-color: #111;
+  color: #ccc;
+  padding: 1rem 1.5rem;
+}
+
+.goog-te-gadget-icon{
+  display: none !important;
+}
+.VIpgJd-ZVi9od-xl07Ob-lTBxed img{
+  display: none !important;
+}
+
+
+
+
+
+/* Add to your component CSS or global style */
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #ff6b00;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

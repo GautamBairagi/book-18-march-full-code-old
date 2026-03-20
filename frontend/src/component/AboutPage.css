@@ -1,0 +1,31 @@
+.text-yellow {
+  color: #ffd700 !important; /* Metallic Gold / Yellow */
+}
+
+.btn-yellow {
+  background-color: #ffd700 !important;
+  border: none;
+  color: #000 !important;
+}
+
+.btn-outline-yellow {
+  border: 1px solid #ffd700 !important;
+  color: #ffd700 !important;
+  background: transparent !important;
+}
+
+.btn-outline-yellow:hover {
+  background-color: #ffd700 !important;
+  color: #000 !important;
+}
+
+.about-card {
+  background: linear-gradient(145deg, #111, #1b1b1b);
+  border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+.section-heading {
+  border-left: 4px solid #ffd700;
+  padding-left: 10px;
+  font-weight: 600;
+}
